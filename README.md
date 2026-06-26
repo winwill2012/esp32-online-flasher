@@ -2,6 +2,12 @@
 
 一个基于浏览器 Web Serial API 和 esptool-js 的 ESP32 在线烧录工作台。
 
+## 在线访问
+
+https://flasher.welinklab.com/
+
+推荐使用桌面版 Chrome 或 Edge 打开。
+
 ## 功能
 
 - 在线选择 USB 串口并识别 ESP 芯片
